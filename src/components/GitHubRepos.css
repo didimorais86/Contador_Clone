@@ -5,7 +5,7 @@
   border: 1px solid #e2e8f0;
   background-color: #f8fafc;
 }
-
+/*#e2e8f0*/
 /* Formulário */
 .github__form {
   display: flex;
@@ -19,21 +19,21 @@
   min-width: 260px;
   padding: 8px 10px;
   border-radius: 8px;
-  border: 1px solid #cbd5f5;
+  border: 1px solid #b8c2e4;
   font-size: 14px;
 }
 
 .github__input:focus {
   outline: none;
   border-color: #3b82f6;
-  box-shadow: 0 0 0 2px rgba(59, 130, 246, 0.25);
+  box-shadow: 0 0 0 2px rgba(1, 13, 32, 0.25);
 }
 
 .github__button {
   padding: 8px 16px;
   border-radius: 8px;
   border: none;
-  background-color: #0f172a;
+  background-color: #4c5f88;
   color: #fff;
   font-weight: 600;
   cursor: pointer;
@@ -41,19 +41,19 @@
 }
 
 .github__button:hover {
-  background-color: #020617;
+  background-color: #1e2a61;
 }
 
 /* Mensagens de estado */
 .github__loading {
-  color: #0f172a;
+  color: #2e0e15;
   font-size: 14px;
 }
 
 .github__error {
   color: #b91c1c;
-  background-color: #fee2e2;
-  border: 1px solid #fecaca;
+  background-color: #fee2f8;
+  border: 1px solid #d6adadbd;
   padding: 8px 10px;
   border-radius: 8px;
   font-size: 14px;
